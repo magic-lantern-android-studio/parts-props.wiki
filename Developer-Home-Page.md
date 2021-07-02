@@ -1,3 +1,13 @@
+This page provides information on developing the Magic Lantern Android Studio **props.jar** library.
+
+# Table of Contents
+
+* [Build Application Framework Props Library](#build-application-framework-props-library)
+  * [Export Jars](#export-jars)
+    * [Export Sources Jar](#export-sources-jar)
+  * [Stage Jars](#stage-jars)
+* [Unit Testing](#unit-testing)
+
 ## Build Application Framework Props Library
 
 To build the Magic Lantern Base library, ***props.jar***, open the existing Android Studio project found at **"~/MagicLantern/parts-props"**. In the Android Studio launch screen, select **"Open an Existing Project"**. In the **"Open File or Project"** dialog panel, navigate to *"~/MagicLantern/parts-props"* directory and select **"OK"**. This will bring up the main Android Studio IDE, showing the *"parts-props"* project in the **"Project"** window (you may need to expand this Window to see the project). By default, the project should successfully build.
